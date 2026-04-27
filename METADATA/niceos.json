@@ -1,0 +1,147 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:jbigkit:jbigkit:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "make"
+    ],
+    "Requires": [
+      "jbigkit-libs(x86-64) = 2.1-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/jbigkit@2.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "a0669c1bfd90e8776e1ec859e03dad2b61c85ae8b87fff13312da70ae22546fb",
+  "metadata_format": 2,
+  "package_dir": "jbigkit",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/jbigkit.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "jbigkit-2.1.tar.gz",
+        "gost12": "2553f3940ef39340da3d995579d8485ff835c85b3f5d69229f8b055f4b43f248",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "jbigkit-2.1.tar.gz",
+        "remote_url": "http://www.cl.cam.ac.uk/~mgk25/download/jbigkit-2.1.tar.gz",
+        "sha256": "de7106b6bfaf495d6865c7dd7ac6ca1381bd12e0d81405ea81e7f2167263d932",
+        "size": 438710,
+        "token": "http://www.cl.cam.ac.uk/~mgk25/download/jbigkit-2.1.tar.gz",
+        "wanted": "jbigkit-2.1.tar.gz"
+      },
+      {
+        "dst_name": "jbigkit-2.1-shlib.patch",
+        "gost12": "1bb0dae9b40fc9dc677a82dac90c9a2e2f42c67054a0c509716b8fb0d2d6554b",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "jbigkit-2.1-shlib.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/jbigkit/raw/rawhide/f/jbigkit-2.1-shlib.patch",
+        "sha256": "fd07dfc8f29ffadf6eb502bbb47b1ca0b7f6698261ed4e8cac581c3b08df8703",
+        "size": 4958,
+        "token": "https://src.fedoraproject.org/rpms/jbigkit/raw/rawhide/f/jbigkit-2.1-shlib.patch",
+        "wanted": "jbigkit-2.1-shlib.patch"
+      },
+      {
+        "dst_name": "jbigkit-2.0-warnings.patch",
+        "gost12": "ebe6f37088ba73772f7bd21915a30cac06316dda5d940c73d5bdf7fed6771473",
+        "index": 1,
+        "kind": "Patch",
+        "pool_path": "jbigkit-2.0-warnings.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/jbigkit/raw/rawhide/f/jbigkit-2.0-warnings.patch",
+        "sha256": "e9616f9eccfa567738b0c470708d60b086b4e0c5c6017449c7f09d0ba9335e28",
+        "size": 2578,
+        "token": "https://src.fedoraproject.org/rpms/jbigkit/raw/rawhide/f/jbigkit-2.0-warnings.patch",
+        "wanted": "jbigkit-2.0-warnings.patch"
+      },
+      {
+        "dst_name": "jbigkit-ldflags.patch",
+        "gost12": "ca452e8b64e2ebca791b25e1331d27310412c60d939f6b5a7ac7e406fb538435",
+        "index": 2,
+        "kind": "Patch",
+        "pool_path": "jbigkit-ldflags.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/jbigkit/raw/rawhide/f/jbigkit-ldflags.patch",
+        "sha256": "dc44325606c1c22f075e87e81091fbf1543c6792dda311c071b0d50d7786ff17",
+        "size": 2173,
+        "token": "https://src.fedoraproject.org/rpms/jbigkit/raw/rawhide/f/jbigkit-ldflags.patch",
+        "wanted": "jbigkit-ldflags.patch"
+      },
+      {
+        "dst_name": "jbigkit-covscan.patch",
+        "gost12": "514e298c8ca44a6d67baf5d57ab9e611aa537247a76ba6d24b34b5087abaec2e",
+        "index": 3,
+        "kind": "Patch",
+        "pool_path": "jbigkit-covscan.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/jbigkit/raw/rawhide/f/jbigkit-covscan.patch",
+        "sha256": "6abe6e18d830e811ff6d386e899f9a6bce1da7f5ed5613930e8e0c79d16c52ea",
+        "size": 1358,
+        "token": "https://src.fedoraproject.org/rpms/jbigkit/raw/rawhide/f/jbigkit-covscan.patch",
+        "wanted": "jbigkit-covscan.patch"
+      }
+    ],
+    "patches_total": 4,
+    "sources_total": 1,
+    "total": 5
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.1-1",
+    "gost12": "5ee2c49e65aa4063755ce03ab7e0a3aba20e8969aaf1068cfb18614845af2351",
+    "license": "GPL-2.0-or-later",
+    "name_tag": "jbigkit",
+    "preprocessed_sha256": "a7f231cf9fc55de24f49ce57e9144bf46bc53f4ab60060decfde3a947d23d20d",
+    "release": "1",
+    "sha256": "0248c87d09d8eaeb7a28c3e88e5ac30a95afb86c4a1ae71a8a71ca60ac4b5559",
+    "summary": "JBIG1 lossless image compression tools",
+    "url": "http://www.cl.cam.ac.uk/~mgk25/jbigkit/",
+    "version": "2.1"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "src.fedoraproject.org",
+      "www.cl.cam.ac.uk"
+    ]
+  }
+}

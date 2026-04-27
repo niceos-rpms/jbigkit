@@ -1,0 +1,5 @@
+e9616f9eccfa567738b0c470708d60b086b4e0c5c6017449c7f09d0ba9335e28  jbigkit-2.0-warnings.patch
+fd07dfc8f29ffadf6eb502bbb47b1ca0b7f6698261ed4e8cac581c3b08df8703  jbigkit-2.1-shlib.patch
+de7106b6bfaf495d6865c7dd7ac6ca1381bd12e0d81405ea81e7f2167263d932  jbigkit-2.1.tar.gz
+6abe6e18d830e811ff6d386e899f9a6bce1da7f5ed5613930e8e0c79d16c52ea  jbigkit-covscan.patch
+dc44325606c1c22f075e87e81091fbf1543c6792dda311c071b0d50d7786ff17  jbigkit-ldflags.patch

@@ -1,0 +1,230 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.cl.cam.ac.uk/~mgk25/jbigkit/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "jbigkit",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "jbigkit"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "0248c87d09d8eaeb7a28c3e88e5ac30a95afb86c4a1ae71a8a71ca60ac4b5559"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "a0669c1bfd90e8776e1ec859e03dad2b61c85ae8b87fff13312da70ae22546fb"
+        }
+      ],
+      "purl": "pkg:rpm/jbigkit@2.1-1",
+      "type": "library",
+      "version": "2.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "de7106b6bfaf495d6865c7dd7ac6ca1381bd12e0d81405ea81e7f2167263d932"
+        }
+      ],
+      "name": "jbigkit-2.1.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "http://www.cl.cam.ac.uk/~mgk25/download/jbigkit-2.1.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "jbigkit-2.1.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fd07dfc8f29ffadf6eb502bbb47b1ca0b7f6698261ed4e8cac581c3b08df8703"
+        }
+      ],
+      "name": "jbigkit-2.1-shlib.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/jbigkit/raw/rawhide/f/jbigkit-2.1-shlib.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "jbigkit-2.1-shlib.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e9616f9eccfa567738b0c470708d60b086b4e0c5c6017449c7f09d0ba9335e28"
+        }
+      ],
+      "name": "jbigkit-2.0-warnings.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/jbigkit/raw/rawhide/f/jbigkit-2.0-warnings.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "jbigkit-2.0-warnings.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "dc44325606c1c22f075e87e81091fbf1543c6792dda311c071b0d50d7786ff17"
+        }
+      ],
+      "name": "jbigkit-ldflags.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/jbigkit/raw/rawhide/f/jbigkit-ldflags.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "jbigkit-ldflags.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6abe6e18d830e811ff6d386e899f9a6bce1da7f5ed5613930e8e0c79d16c52ea"
+        }
+      ],
+      "name": "jbigkit-covscan.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "3"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/jbigkit/raw/rawhide/f/jbigkit-covscan.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "jbigkit-covscan.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.cl.cam.ac.uk/~mgk25/jbigkit/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "jbigkit",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "jbigkit"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "0248c87d09d8eaeb7a28c3e88e5ac30a95afb86c4a1ae71a8a71ca60ac4b5559"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "a0669c1bfd90e8776e1ec859e03dad2b61c85ae8b87fff13312da70ae22546fb"
+        }
+      ],
+      "purl": "pkg:rpm/jbigkit@2.1-1",
+      "type": "library",
+      "version": "2.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
